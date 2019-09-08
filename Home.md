@@ -1,0 +1,1 @@
+All conditions and settings are specified in CSV config file, except for service accounts UPN and password.
