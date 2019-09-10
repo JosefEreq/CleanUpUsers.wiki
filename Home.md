@@ -1,1 +1,1 @@
-All conditions and settings are specified in CSV config file, except for service accounts which are specified in the script.
+All conditions and settings are specified in the CSV config file, except for service accounts which are specified in the script.
